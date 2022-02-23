@@ -2,26 +2,26 @@ Here you will learn how to navigate the discord and the minecraft server.
 Let's start off wit the frequently ask questions; click below to be taken to the FAQ page.
 
 # Table of Contents
-1. [Introduction](##1.-introduction)
-2. [Rules](##2.-rules)
-&nbsp;&nbsp;&nbsp;&nbsp;2.1 [Common Courtesy](###2.1-common-courtesy)
-&nbsp;&nbsp;&nbsp;&nbsp;2.2 [No Abuse]
-&nbsp;&nbsp;&nbsp;&nbsp;2.3
-&nbsp;&nbsp;&nbsp;&nbsp;2.4
-&nbsp;&nbsp;&nbsp;&nbsp;2.5
-3. [Staff Team & Staff Support](##3.-staf-team-&-staff-support)
-&nbsp;&nbsp;&nbsp;&nbsp;3.1
-&nbsp;&nbsp;&nbsp;&nbsp;3.2
-4. [Server Info](##4.-server-info)
-5. [Joining The Game](##5.-joining-the-game)
-&nbsp;&nbsp;&nbsp;&nbsp;5.1
-&nbsp;&nbsp;&nbsp;&nbsp;5.2
-&nbsp;&nbsp;&nbsp;&nbsp;5.3
-&nbsp;&nbsp;&nbsp;&nbsp;5.4
-6. [Plugins](##6.-plugins)
-7. [FAQ](##7.-faq)
-&nbsp;&nbsp;&nbsp;&nbsp;7.1
-&nbsp;&nbsp;&nbsp;&nbsp;7.2
+1. [Introduction](##1.-introduction)<br/>
+2. [Rules](##2.-rules)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;2.1 [Common Courtesy](###2.1-common-courtesy)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;2.2 [No Abuse]<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;2.3<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;2.4<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;2.5<br/>
+3. [Staff Team & Staff Support](##3.-staf-team-&-staff-support)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;3.1<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;3.2<br/>
+4. [Server Info](##4.-server-info)<br/>
+5. [Joining The Game](##5.-joining-the-game)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;5.1<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;5.2<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;5.3<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;5.4<br/>
+6. [Plugins](##6.-plugins)<br/>
+7. [FAQ](##7.-faq)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;7.1<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;7.2<br/>
 
 
 ## [FAQ Page](https://github.com/NewHorizonsMC/.github/blob/main/lib/text/faq.md)
