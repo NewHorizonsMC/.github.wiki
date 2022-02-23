@@ -1,9 +1,7 @@
-# New Horizons SMP Wiki
-
 Here you will learn how to navigate the discord and the minecraft server.
 Let's start off wit the frequently ask questions; click below to be taken to the FAQ page.
 
-### Table of Contents
+# Table of Contents
 1. [Introduction](##1.-introduction)
 2. [Rules](##2.-rules)
 &nbsp;&nbsp;&nbsp;&nbsp;2.1 [Common Courtesy](###2.1-common-courtesy)
