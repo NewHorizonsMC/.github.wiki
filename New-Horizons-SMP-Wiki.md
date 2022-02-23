@@ -127,6 +127,8 @@ There is also a [dynmap](http://newhorizonssmp.minecraft.best:8100/#) plugin whi
 
 ### 5.1 portal hub
 
+
+
 > The portal hub is the connecting place to different worlds in the server, which are the SMP, creative and event worlds. 
 > To enter these worlds, simply walk up to the ship, and step on the amethyst blocks.
 
