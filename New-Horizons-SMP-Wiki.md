@@ -3,25 +3,25 @@ Let's start off wit the frequently ask questions; click below to be taken to the
 
 # Table of Contents
 1. [Introduction](#1-introduction)<br/>
-2. [Rules](#2.-rules)<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;2.1 [Common Courtesy](#2.1-common-courtesy)<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;2.2 [No Abuse]<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;2.3<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;2.4<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;2.5<br/>
+2. [Rules](#2-rules)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;2.1 [Common Courtesy](#21-common-courtesy)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;2.2 [No Abuse](#22-no-abuse)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;2.3 [No Unwanted PVP](#23-no-unwanted-pvp)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;2.4 [No Stealing](#24-no-stealing)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;2.5 [Encourage the Market](#25-encourage-the-market)<br/>
 3. [Staff Team & Staff Support](#3-staff-team-&-staff-support)<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;3.1<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;3.2<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;3.1 [Meet the Staff Members](#31-meet-the-staff-members)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;3.2 [Staff Support](#32-staff-support)<br/>
 4. [Server Info](##4-server-info)<br/>
 5. [Joining The Game](#5-joining-the-game)<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;5.1<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;5.2<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;5.3<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;5.4<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;5.1 [Portal Hub](#51-portal-hub)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;5.2 [SMP World](#52-smp-world)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;5.3 [Creative World](#53-creative-world)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;5.4 [Event World](#54-event-world)<br/>
 6. [Plugins](#6-plugins)<br/>
 7. [FAQ](#7-faq)<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;7.1<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;7.2<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;7.1 [Server FAQ](#71-server-faq)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;7.2 [Plugin FAQ](#72-server-faq)<br/>
 
 ----------------------------------------------
 
