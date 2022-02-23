@@ -22,7 +22,7 @@ Let's start off wit the frequently ask questions; click below to be taken to the
 6. [Plugins](#6-plugins)<br/>
 7. [FAQ](#7-faq)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;7.1 [Server FAQ](#71-server-faq)<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;7.2 [Plugin FAQ](#72-server-faq)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;7.2 [Plugins FAQ](#72-plugins-faq)<br/>
 
 ----------------------------------------------
 
