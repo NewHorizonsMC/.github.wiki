@@ -23,8 +23,7 @@ Let's start off wit the frequently ask questions; click below to be taken to the
 &nbsp;&nbsp;&nbsp;&nbsp;7.1<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;7.2<br/>
 
-
-## [FAQ Page](https://github.com/NewHorizonsMC/.github/blob/main/lib/text/faq.md)
+----------------------------------------------
 
 ## 1. INTRODUCTION
 
